@@ -1,0 +1,36 @@
+2026-07-07 07:17:34 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\DELL\eclipse-workspace\OpenCartDemo\Master.xml] otherwise TestNG may fail or not work as expected.
+2026-07-07 07:20:45 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\DELL\eclipse-workspace\OpenCartDemo\Master.xml] otherwise TestNG may fail or not work as expected.
+2026-07-07 07:26:57 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\DELL\eclipse-workspace\OpenCartDemo\Master.xml] otherwise TestNG may fail or not work as expected.
+2026-07-07 07:26:57 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\OpenCartDemo\Master.xml
+
+2026-07-07 07:27:03 INFO  TC_001_AccountRegistrationTest:16 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-07-07 07:27:04 INFO  TC_001_AccountRegistrationTest:22 - Clicked on MyAccount Link.. 
+2026-07-07 07:27:04 INFO  TC_001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-07-07 07:27:04 INFO  TC_001_AccountRegistrationTest:26 - Providing customer details...
+2026-07-07 07:27:07 INFO  TC_001_AccountRegistrationTest:36 - Validating expected message..
+2026-07-07 07:27:07 INFO  TC_001_AccountRegistrationTest:39 - Test passed
+2026-07-07 07:27:07 INFO  TC_001_AccountRegistrationTest:48 - ***** Finished TC001_AccountRegistrationTest *****
+2026-07-07 07:27:11 INFO  TC_002_LoginTest:16 - **** Starting TC_002_LoginTest  ****
+2026-07-07 07:27:11 INFO  TC_002_LoginTest:23 - clicked on myaccount link on the home page..
+2026-07-07 07:27:11 INFO  TC_002_LoginTest:25 - clicked on login link under myaccount..
+2026-07-07 07:27:11 INFO  TC_002_LoginTest:28 - Entering valid email and password..
+2026-07-07 07:27:13 INFO  TC_002_LoginTest:32 - clicked on ligin button..
+2026-07-07 07:27:13 INFO  TC_002_LoginTest:42 - **** Finished TC_002_LoginTest  ****
+2026-07-07 07:27:55 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\DELL\eclipse-workspace\OpenCartDemo\Master.xml] otherwise TestNG may fail or not work as expected.
+2026-07-07 07:27:55 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\DELL\eclipse-workspace\OpenCartDemo\Master.xml
+
+2026-07-07 07:28:01 INFO  TC_001_AccountRegistrationTest:16 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-07-07 07:28:01 INFO  TC_001_AccountRegistrationTest:22 - Clicked on MyAccount Link.. 
+2026-07-07 07:28:02 INFO  TC_001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-07-07 07:28:02 INFO  TC_001_AccountRegistrationTest:26 - Providing customer details...
+2026-07-07 07:28:05 INFO  TC_001_AccountRegistrationTest:36 - Validating expected message..
+2026-07-07 07:28:05 INFO  TC_001_AccountRegistrationTest:39 - Test passed
+2026-07-07 07:28:05 INFO  TC_001_AccountRegistrationTest:48 - ***** Finished TC001_AccountRegistrationTest *****
+2026-07-07 07:28:07 INFO  TC_002_LoginTest:16 - **** Starting TC_002_LoginTest  ****
+2026-07-07 07:28:07 INFO  TC_002_LoginTest:23 - clicked on myaccount link on the home page..
+2026-07-07 07:28:08 INFO  TC_002_LoginTest:25 - clicked on login link under myaccount..
+2026-07-07 07:28:08 INFO  TC_002_LoginTest:28 - Entering valid email and password..
+2026-07-07 07:28:09 INFO  TC_002_LoginTest:32 - clicked on ligin button..
+2026-07-07 07:28:09 INFO  TC_002_LoginTest:42 - **** Finished TC_002_LoginTest  ****
